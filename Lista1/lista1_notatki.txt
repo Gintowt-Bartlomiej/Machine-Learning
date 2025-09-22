@@ -1,0 +1,6 @@
+Trzeba oczyscic dane
+	moze brakowac danych
+	Do transformacji (normalizacji) danych wykorzystać
+	najprościej usunac wartości odstające
+	standaryzacja (x-ex)\sigma
+	uwazac na odchylenie = 0 bo bedzie jedna wartośc cechy dla wszystkich 

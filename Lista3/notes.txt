@@ -1,0 +1,51 @@
+1. Drzewa decyzyjne:
+    Drzewo decyzyjne składa się z węzłów, które reprezentują testy na cechach danych, oraz krawędzi, które reprezentują wyniki tych testów.
+
+    Podczas trenowania, algorytm buduje drzewo rekurencyjnie poprzez podział zbioru danych na podzbiory na podstawie wartości cechy.
+
+    Celem jest minimalizacja pewnego kryterium impurity (np. Gini impurity, entropia) w każdym węźle.
+
+    Algorytm wybiera cechę i punkt podziału, który najlepiej separuje dane.
+
+    Po zbudowaniu drzewa, predykcja dla nowego punktu danych polega na przechodzeniu przez drzewo od korzenia do liścia, wykonując testy na cechach w każdym węźle, aż dotrze do liścia
+
+    Korzeń na górze, liście na dole
+
+
+2. Co znajduje się w liściach drzewa?
+    W liściach drzewa decyzyjnego znajdują się końcowe decyzje lub prognozy.
+    
+    Każdy liść reprezentuje konkretne przyporządkowanie do klasy lub wartość numeryczną.
+
+
+3. Czy przycinanie drzewa (pruning) jest potrzebne? Na czym polega ten proces?
+    Przycinanie drzewa decyzyjnego (pruning) jest techniką optymalizacji modelu, która polega na redukcji rozmiaru drzewa poprzez usunięcie niektórych węzłów i krawędzi.
+
+    Celem przycinania jest poprawa ogólnej zdolności modelu do generalizacji, czyli jego zdolności do efektywnego klasyfikowania nowych, nieznanych danych.
+
+    Przycinanie drzewa decyzyjnego jest istotne, ponieważ pomaga kontrolować nadmierne dopasowanie (overfitting) modelu do danych treningowych
+
+
+4. Czy drzewo może być za „duże” lub za „małe”?
+    Tak, zbyt duże prowadzić może do przeuczenia, zbyt małe do niedouczenia
+
+
+5. Dlaczego typ/rozmiar kroswalidacji może mieć duży wpływ na skuteczność modelu?
+    Zwykła kroswalidacja (ang. regular cross-validation) polega na losowym podziale zbioru danych na zbiory treningowy i testowy.
+
+    Stratyfikowana kroswalidacja (ang. stratified cross-validation) jest techniką kroswalidacji, która zachowuje proporcje klas w zbiorze danych podczas podziału
+
+    Dla nierównomiernego podziału klas lepsza stratyfikowalna
+
+
+6. Czy drzewo decyzyjne potrzebuje normalizacji/standaryzacji/dyskretyzacji danych?
+    Nie, są odporne na róznice w skali
+
+
+7. Na czym polega wagowanie klas?
+    nadanie różnych wag klasom w celu uwzględnienia nierównowagi między klasami w zbiorze danych
+
+
+8. Przeuczenie drzewa
+    Zbyt głębokie drzewo, bo model moze sie dopasować do szumu albo niereprezentatywnych cech
+
